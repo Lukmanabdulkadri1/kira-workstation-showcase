@@ -29,8 +29,14 @@ Tech Stack
 Python · SQL · DuckDB · SQLite · SQLGlot · SQLAlchemy · Pandas · NumPy · PyInstaller · WebView2 · Hugging Face
 
 Screenshots / Demo
+<img width="2557" height="1530" alt="Kira Workstation 12_1_2026 1_44_58 PM" src="https://github.com/user-attachments/assets/f7b7ec0e-828d-427e-be70-67862933d718" />
 
-(Add 2–4 screenshots of Kira Workstation here—e.g., Pipeline Workbench, Gold Advisor, ML Forecast Chart, Dashboard View—by dragging and dropping images directly into GitHub's README editor.)
+### Predictive ML & 14-Day Forecasting
+![Kira Predictive ML & Forecasting](forecast.jpg)
+
+### Statistical Anomaly Detection (3.5σ MAD)
+![Kira Anomaly Detection](anomaly.jpg)
+
 
 Contact
 
